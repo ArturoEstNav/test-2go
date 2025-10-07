@@ -1,0 +1,7 @@
+<h1>HI</h1>
+
+<%= form_with url: some_path, method: :post do |form| %>
+  <%= form.label :zip_code, "Enter your query:" %>
+  <%= form.text_field :zip_code %>
+  <%= form.submit "Search" %>
+<% end %>
